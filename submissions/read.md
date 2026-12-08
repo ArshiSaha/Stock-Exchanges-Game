@@ -1,4 +1,4 @@
-# Explainable Multi-Factor Alpha Model
+# Stock Exchanges Game
 
 ## Week 0 Assignment
 Questions: `assignments/week0/Week0_Assignment.ipynb`
